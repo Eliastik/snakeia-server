@@ -32,7 +32,7 @@ const fetch            = (...args) => import('node-fetch').then(({default: fetch
 const cookieParser     = require("cookie-parser");
 const ioCookieParser   = require("socket.io-cookie-parser");
 const i18n             = require("i18n");
-const rateLimit        = require("express-rate-limit");
+const { rateLimit }    = require("express-rate-limit");
 const winston          = require("winston");
 const { doubleCsrf }   = require("csrf-csrf");
 const bodyParser       = require("body-parser");

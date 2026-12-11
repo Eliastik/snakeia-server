@@ -1,5 +1,8 @@
 # English
 
+* Version 2.3.1 (12/11/2026):
+    - Update dependencies
+
 * Version 2.3.0 (11/19/2026):
     - Added support for YAML config files (now the recommended config format)
     - The configuration is now validated using a JSON Schema: if the config is invalid, the server won't start and the config error will be displayed
@@ -164,6 +167,9 @@
     - Version based on SnakeIA version 2.1.
 
 # Français
+
+* Version 2.3.1 (11/12/2026) :
+    - Mise à jour des dépendences
 
 * Version 2.3.0 (19/11/2026) :
     - Ajout de la prise en charge des fichiers de configuration YAML (désormais le format de configuration recommandé)

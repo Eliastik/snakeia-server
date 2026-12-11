@@ -8,7 +8,7 @@ A server for my [SnakeIA](https://github.com/Eliastik/snakeia) game, written in 
 
 ## About this server
 
-* Version 2.3.0 (11/19/2026)
+* Version 2.3.1 (12/11/2026)
 * Made in France by Eliastik - [eliastiksofts.com](http://eliastiksofts.com) - Contact : [eliastiksofts.com/contact](http://eliastiksofts.com/contact)
 * License: GNU GPLv3 (see LICENCE.txt file)
 
@@ -76,7 +76,7 @@ The configuration is checked against a JSON Schema located at `config/config.sch
 ````yaml
 # SnakeIA server - default configuration
 ServerConfig:
-  version: "2.3.0"            # The server version
+  version: "2.3.1"            # The server version
   hideVersion: false          # Hide or show the version of the server
   port: 3000                  # The port where the server runs
   enableHttps: false          # Enable or disable HTTPS listening on the server. If disabled, the server will only listen on HTTP.
@@ -140,7 +140,7 @@ Un serveur pour mon jeu [SnakeIA](https://github.com/Eliastik/snakeia), écrit e
 
 ## À propos de ce serveur
 
-* Version 2.3.0 (19/11/2026)
+* Version 2.3.1 (11/12/2026)
 * Made in France by Eliastik - [eliastiksofts.com](http://eliastiksofts.com) - Contact : [eliastiksofts.com/contact](http://eliastiksofts.com/contact)
 * Licence : GNU GPLv3 (voir le fichier LICENCE.txt)
 
@@ -208,7 +208,7 @@ La configuration est vérifiée par rapport à un schéma JSON situé dans `conf
 ````yaml
 # SnakeIA server - configuration par défaut
 ServerConfig:
-  version: "2.3.0"            # La version du serveur
+  version: "2.3.1"            # La version du serveur
   hideVersion: false          # Masque ou affiche la version du serveur
   port: 3000                  # Le port sur lequel lancer le serveur
   enableHttps: false          # Activer ou désactiver l'écoute du serveur en HTTPS. Si désactivé, le serveur n'écoutera qu'en HTTP.

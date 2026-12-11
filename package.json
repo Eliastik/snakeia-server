@@ -1,6 +1,6 @@
 {
   "name": "snakeia-server",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "description": "Server for multiplaying in SnakeIA (https://github.com/Eliastik/snakeia)",
   "main": "server.js",
   "scripts": {
@@ -25,11 +25,11 @@
     "csrf-csrf": "^4.1.0",
     "ejs": "^7.0.2",
     "express": "^5.3.0",
-    "express-rate-limit": "^8.7.5",
+    "express-rate-limit": "^8.7.6",
     "html-entities": "^2.6.0",
     "i18n": "^0.15.4",
-    "jose": "^6.2.18",
-    "js-yaml": "^5.5.0",
+    "jose": "^6.3.1",
+    "js-yaml": "^5.6.0",
     "node-fetch": "^3.3.2",
     "seedrandom": "^3.0.5",
     "semver": "^7.8.6",
@@ -40,23 +40,26 @@
   },
   "overrides": {
     "@tensorflow/tfjs-node": {
-      "tar": "^7.5.22",
-      "qs": "6.16.1"
+      "tar": "^8.1.7",
+      "qs": "^6.17.2"
+    },
+    "rimraf": {
+      "glob": "^14.0.9"
     },
     "@mapbox/node-pre-gyp": {
-      "tar": "^7.5.22"
+      "tar": "^8.1.7"
     },
     "express": {
-      "qs": "^6.16.1"
+      "qs": "^6.17.2"
     },
     "body-parser": {
-      "qs": "^6.16.1"
+      "qs": "^6.17.2"
     },
     "adm-zip": "^0.6.1",
-    "minimatch": "^11.0.1"
+    "minimatch": "^11.0.2"
   },
   "allowScripts": {
-    "@tensorflow/tfjs-node@4.22.0": true,
+    "@tensorflow/tfjs-node@4.22.0": false,
     "core-js@3.29.1": true
   }
 }

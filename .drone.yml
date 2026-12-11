@@ -3,7 +3,7 @@ name: default
 
 steps:
 - name: build
-  image: node
+  image: node:26
   commands:
     - npm install
 - name: publish
@@ -15,5 +15,5 @@ steps:
     password:
       from_secret: REGISTRY_PASSWORD
     tags:
-      - 2.3.0
+      - 2.3.1
       - latest
